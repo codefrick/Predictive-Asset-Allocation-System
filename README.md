@@ -119,8 +119,4 @@ Each stock's forecast performance (MAE, RMSE, R²) is saved in `/reports/*.txt`.
 - Introduce **explainability** (SHAP/feature importances) for risk model.
 - Add **backtesting** functionality using historical test sets.
 
-## 📧 Author
 
-Developed by [Your Name Here]  
-Contact: [you@example.com]  
-License: MIT
