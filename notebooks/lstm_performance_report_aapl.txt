@@ -1,0 +1,4 @@
+LSTM Model Performance on AAPL
+MAE  : 1.0738
+RMSE : 1.4704
+R²   : 0.9994
